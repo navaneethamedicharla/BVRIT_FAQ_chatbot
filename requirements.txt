@@ -1,0 +1,28 @@
+# BVRIT Hyderabad FAQ Chatbot - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core RAG pipeline
+langchain==0.3.25
+langchain-core==0.3.61
+langchain-community==0.3.23
+langchain-text-splitters==0.3.8
+langchain-huggingface==0.1.2
+
+# Vector store
+faiss-cpu==1.11.0
+
+# FREE local embeddings
+sentence-transformers==3.4.1
+
+# Groq SDK
+groq==0.13.1
+
+# Streamlit UI
+streamlit==1.45.1
+
+# Environment management
+python-dotenv==1.1.0
+
+# Utilities
+numpy==2.2.6
+pandas==2.2.3

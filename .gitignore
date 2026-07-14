@@ -1,0 +1,33 @@
+# ── Secrets — NEVER commit these ──────────────────────────────────────────────
+.env
+
+# ── User data & session logs ───────────────────────────────────────────────────
+user_profiles.json
+chatbot_calls.jsonl
+*.jsonl
+
+# ── Generated index (rebuilt by running ingest.py) ────────────────────────────
+faiss_index/
+
+# ── Python cache & bytecode ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ── Virtual environment ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── OS / editor junk ──────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# ── Streamlit local secrets ───────────────────────────────────────────────────
+.streamlit/secrets.toml
